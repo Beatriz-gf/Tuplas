@@ -1,0 +1,268 @@
+#TUPLAS
+
+#as tuplas são imutáveis :)
+
+
+'''Tuplas usam ()
+
+Listas usam []
+
+Dicionários usam {}'''
+
+
+
+'''lanche = ('Hamburguer', 'Pizza', 'Salada', 'Batata frita')
+print(lanche)
+print('Fatiamentos: ')
+print(lanche[0:3])
+print(lanche[1:])
+print(lanche[-2])
+
+print(len(lanche))
+
+for c in lanche:
+    print(c)        # a cada repetição, ele volta e substitui o valor pelo novo item e para quando a lista acabar'''
+
+
+
+
+
+'''#podemos fazer tbm sem os parenteses:
+lanche = 'hamburguer', 'suco', 'pizza', 'pudim','batata frita'
+print(lanche)
+
+#posições dos itens
+print(lanche[0])
+print(lanche[1])
+print(lanche[2])
+print(lanche[3])
+
+#posições dos itens ao contrário
+print(lanche[-1])
+print(lanche[-2])
+print(lanche[-3])
+print(lanche[-4])
+
+#intervalos da tupla
+#o último número sempre é ignorado
+print(lanche[1:3])
+print(lanche[:3])
+print(lanche[-2:])'''
+
+
+
+
+
+'''#forma 1:
+
+for comida in lanche:
+    print(f'Eu vou comer {comida}')
+print(f'Comi pra caramba!')
+print('-='*20)
+
+#forma 2:
+
+for contador in range(0, len(lanche)):
+    print(f'Eu vou comer {lanche[contador]} na posicao {contador}')   #{mostre o lanche[nas posições do contador]}
+print('-='*20)
+
+#forma 3:
+
+for posicao, comida in enumerate(lanche):
+    print(f'Eu vou comer {comida} na posição {posicao}')
+print('-='*20)'''
+
+
+
+
+
+'''
+a = (1,2,3)
+b= (2,3, 4,5,6,)
+c = (a+b)
+print(c)  #(1,2,3,2,3,4,5,6)
+
+print(c.count(3))   #conte quantos 3 temos
+print(c.index(5))   #mostre a posição do primeiro 2 que aparecer
+print(a.index(2))
+'''
+
+# a única coisa que podemos fazer com a tupla é deletá-la inteiramente. mas não os seus itens um por vez.
+
+
+
+
+# DESAFIOS TUPLA
+
+#Desafio 72
+
+'''CRIE UM PROGRAMA QUE TENHA UMA TUPLA TOTALMENTE PREENCHIDA COM UMA CONTAGEM POR EXTENSO DE 0 ATÉ 20.
+
+SEU PROGRAMA DEVERÁ LER UM NÚMERO PELO TECLADO (ENTRE 0 E 20) E MOSTRÁ-LO POR EXTENSO.'''
+
+'''tupla = ('zero', 'um', 'dois', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez', 'onze', 'doze', 'treze',
+         'catorze', 'quinze', 'dezesseis', 'dezessete', 'dezoito', 'dezenove', 'vinte')
+
+numero = int(input('Digite um número de 0 a 20: '))
+while 0 > numero > 20:
+    print('Número inválido :( Tente novamente: ')
+    numero = int(input('Digite um número de 0 a 20: '))
+print(f'O número digitado foi: {tupla[numero]}')'''
+
+
+
+
+
+
+
+
+#Desafio 73:
+
+'''CRIE UMA TUPLA PREENCHIDA COM OS 20 PRIMEIROS COLOCADOS NA TABELA DO BRASILEIRÃO, NA ORDEM, DE COLOCAÇÃO. E MOSTRE:
+
+A) APENAS OS 5 PRIMEIROS COLOCADOS.
+
+B) OS ÚLTIMOS 4 COLOCADOS DA TABELA.
+
+C) UMA LISTA COM OS TIMES EM ORDEM ALFABÉTICA.
+
+D) EM QUE POSIÇÃO NA TABELA ESTÁ O TIME DA CHAPECOENSE.'''
+
+'''tupla = ('palmeiras', 'sao paulo', 'corinthians', 'bahia', 'fluminense', 'athletico', 'bragantino', 'gremio',
+         'chapecoense', 'mirassol', 'flamengo', 'coritiba', 'santos', 'botafogo', 'vitoria', 'remo', 'atletico mg',
+         'internacional', 'cruzeiro', 'vasco')
+
+primeiros = tupla[:5]
+ultimos = tupla[-4:]
+ordem_alfabetica = sorted(tupla)
+
+print(f'Os 5 primeiros colocados são {primeiros}')
+print(f'Os 4 últimos colocados são {ultimos}')
+print(f'A lista dos times em ordem alfabética é {ordem_alfabetica}')
+print(f'O time da Chapecoense está na posição {tupla.index('chapecoense')}')'''
+
+
+
+
+
+
+
+#Desafio 74:
+
+'''CRIE UM PROGRAMA
+QUE VAI GERAR CINCO NÚMEROS ALEATÓRIOS E COLOCAR EM UMA TUPLA.
+
+DEPOIS DISSO, MOSTRE A LISTAGEM DE NÚMEROS GERADOS E TAMBÉM INDIQUE O MENOR E O MAIOR VALOR QUE ESTÃO NA TUPLA.
+'''
+
+'''import random
+
+cont = 0
+numeros =[]                                                 #cria uma lista vazia chamada numeros
+
+
+for c in range(5):                                          # Escolhe 5 números
+    tupla_aleatorios = random.randint(1, 100)         # Gera uma tupla de escolha aleatória com números entre 1 e 100
+    numeros.append(tupla_aleatorios)                        # guarda os números da tupla a aca ciclo, dentro da lista
+    print(tupla_aleatorios)
+
+print(f'O maior número é {max(numeros)} e o menor número é {min(numeros)}') #mostra o maior e o menor dos números que foram guardados dentro da lista
+'''
+
+
+
+
+
+
+#Desafio 75:
+
+'''DESENVOLVA UM PROGRAMA QUE LEIA QUATRO VALORES PELO TECLADO E GUARDE-OS EM UMA TUPLA. NO FINAL, MOSTRE:
+
+A) QUANTAS VEZES APARECEU O VALOR 9.
+
+B) EM QUE POSIÇÃO FOI DIGITADO O PRIMEIRO VALOR 3. #tenho que criar uma tupla
+
+C) QUAIS FORAM OS NÚMEROS PARES.
+'''
+
+'''cont = 0
+nove = 0
+lista = []
+
+for c in range (4):
+    n = int(input('Digite um número de 1 a 10: '))
+    cont +=1
+
+    lista.append(n)                     #criamos uma lista para guardar os números digitados a cada repetição
+
+    if n == 9:
+        nove += 1
+
+print(f'O número 9 foi digitado {nove} vezes')
+print(f'O primeiro valor 3 foi digitado na posição {(lista.index(3))}')'''
+
+
+
+
+#Desafio 76:
+
+'''CRIE UM PROGRAMA QUE TENHA UMA TUPLA ÚNICA COM NOMES DE PRODUTOS E SEUS RESPECTIVOS PREÇOS, NA SEQUÊNCIA.
+
+NO FINAL, MOSTRE UMA LISTAGEM DE PREÇOS, ORGANIZANDO OS DADOS EM FORMA TABULAR.
+'''
+
+
+'''
+
+tupla = ('Computador', 3700, 'Tablet', 2500, 'Protetor solar', 100, 'batom', 25, 'roupas', 1800,'curso', 300)
+
+for pos in range(0, len(tupla)):
+
+    if type (tupla[pos]) is str:            #se for o nome
+        print(f'{tupla[pos] :.<40}', end = '')
+
+    else:
+        print(f'R$ {tupla[pos] :>5.2f}')
+        
+'''
+
+
+
+
+#Desafio 77:
+
+'''CRIE UM PROGRAMA QUE TENHA UMA TUPLA COM VÁRIAS PALAVRAS (NÃO USAR ACENTOS). DEPOIS DISSO, VOCÊ DEVE MOSTRAR, 
+PARA CADA PALAVRA, QUAIS SÃO AS SUAS VOGAIS.
+'''
+
+'''vogais = ('a', 'e', 'i', 'o', 'u')
+palavras = ('maceio', 'esmalte', 'unidos', 'samba', 'sorriso')
+
+#verificar se vogais está em palavras
+#para cada palavra indicar quais vogais [pos]
+
+for pos_palavra in range(0,len(palavras)):                                                   #PARA CADA PALAVRA
+     print(f'Na palavra {palavras[pos_palavra]} temos as vogais: ', end = '')
+
+     for pos_vogal in range(0, len(vogais)):                                                 #PARA CADA VOGAL
+         if vogais[pos_vogal] in palavras[pos_palavra]:
+             print(vogais[pos_vogal], end = ' ')
+
+     print()
+'''
+
+#TRADUÇÃO:
+
+#para as palavras(posições) percorrendo todo o comprimento da tupla de palavras:
+#printe 'na palavra TAL temos as vogais...............
+    #REPETE ESSE PROCESSO PARA TODAS AS PALAVRAS
+
+
+    # para todas as posições da tupla de vogais...
+        # se as vogais (posições) estiverem nas palavras (posições)
+            #..........printe as vogais para terminar a frase :)
+
+    #Printe um espaço vazio
+
+#CADA PALAVRA E CADA VOGAL, É UMA POSIÇÃO DA TUPLA :) O PC NÃO SABE QUAIS AS VOGAIS, MAS SABE AS POSIÇÕES
+
